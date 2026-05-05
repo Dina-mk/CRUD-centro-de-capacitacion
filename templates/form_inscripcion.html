@@ -1,0 +1,40 @@
+{% extent "base.html" %} 
+
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h2> Nueva inscripcion</h2>
+
+</div>
+<div class="card-body">
+<form action="" method="POST">
+    <div class="mb-3">
+        <label for=""class="from-lab"> descripcion </label>
+        <input type="date" class="form-control" name="fecha" required>
+        value="{{ curso.id if curso else ''}}" required>
+    </div>
+    <div class="mb-3">
+        <label for=""class="from-lab">estudiante</label>
+        <select name="estudiante_id" class="from-select" required>
+            <option value="">---seleccione estudiante--- </option>
+            {%for item in estudiante%}
+
+            {% endfor%}
+
+
+        </select>
+
+
+        <input type="number" class="form-control" name="horas" values="{{ curso.horas if curso else ''}}" required>
+    </div>
+    <button class="btn btn-primary" type="submit">Enviar</button>
+
+</form>
+</div>
+
+</div>
+
+
+
+{% endblock %}

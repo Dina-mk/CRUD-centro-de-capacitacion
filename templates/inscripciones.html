@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1> Inscripciones </h1>
+
+<table class="table table-stiped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Fecha</th>
+            <th>estudiante</th>
+            <th>Curso</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in cursos %}
+        <tr>
+            <td>{{ item.id }}</td>
+            <td>{{ item.fecha }} </td>
+            <td>{{ item.estudiante }}</td>
+            <td>{{ item.curso }}</td>
+            <td></td>
+        </tr>
+        {% endfor %}
+    </tbody>
+
+</table>
+
+{% endblock %}
